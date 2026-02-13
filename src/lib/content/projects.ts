@@ -2,15 +2,15 @@ import type { ProjectItem } from "@/types";
 
 export const projects: ProjectItem[] = [
   {
-    title: "Nexa Commerce",
+    title: "Personal Portfolio",
     description:
-      "Landing page e-commerce dengan alur narasi produk, visual yang kuat, dan performa mobile yang tinggi.",
+      "Website portfolio personal dengan design modern, smooth scrolling, animasi interaktif, dan contact form berbasis API.",
     stack: ["Next.js", "TypeScript", "Tailwind", "Framer Motion"],
-    year: "2025",
-    category: "E-commerce Landing",
-    impact: "CTR hero meningkat 21% setelah redesign.",
-    liveUrl: "#",
-    repoUrl: "#",
+    year: "2026",
+    category: "Portfolio Website",
+    impact: "Menyediakan profil profesional yang bisa diakses publik 24/7.",
+    liveUrl: "https://porto-main.vercel.app",
+    repoUrl: "https://github.com/scotia03/porto-main",
   },
   {
     title: "Studio Profile",

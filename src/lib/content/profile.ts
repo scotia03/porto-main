@@ -1,3 +1,5 @@
+import { siteConfig } from "@/lib/site";
+
 export const profile = {
   name: "Helmi Scotya",
   role: "Frontend Web Developer",
@@ -14,6 +16,7 @@ export const profile = {
   links: {
     linkedin: "https://www.linkedin.com/in/Hilmiscotya",
     github: "https://github.com/scotia03",
+    website: siteConfig.url,
     behance: "#",
   },
 };

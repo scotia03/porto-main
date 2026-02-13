@@ -9,6 +9,9 @@ Portfolio modern dengan stack:
 - Lenis smooth scroll
 - API contact form via SMTP (Nodemailer)
 
+Live website: https://porto-main.vercel.app  
+Repository: https://github.com/scotia03/porto-main
+
 ## Menjalankan Project
 
 ```bash
