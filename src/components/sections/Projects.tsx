@@ -4,6 +4,14 @@ import { motion } from "framer-motion";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { projects } from "@/lib/content";
 
+function getHost(url: string) {
+  try {
+    return new URL(url).host;
+  } catch {
+    return url;
+  }
+}
+
 export function Projects() {
   return (
     <section id="projects" className="px-6 py-20">
@@ -11,7 +19,7 @@ export function Projects() {
         <SectionHeading
           kicker="Projects"
           title="Beberapa project yang menunjukkan style dan cara kerja saya"
-          description="Setiap project dibangun dengan pendekatan performa, kejelasan struktur, dan pengalaman pengguna yang halus."
+          description="Project di bawah ini sudah live di production. Klik Live Demo untuk melihat hasil deploy langsung."
         />
         <div className="mt-10 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
           {projects.map((project, index) => (
@@ -39,6 +47,9 @@ export function Projects() {
               <p className="mt-4 rounded-xl border border-border/80 bg-background px-3 py-2 text-sm text-muted">
                 {project.impact}
               </p>
+              <p className="mt-3 w-fit rounded-full border border-border bg-background px-3 py-1 text-xs text-muted">
+                Live: {getHost(project.liveUrl)}
+              </p>
               <ul className="mt-4 flex flex-wrap gap-2">
                 {project.stack.map((item) => (
                   <li
@@ -56,7 +67,7 @@ export function Projects() {
                   target="_blank"
                   rel="noreferrer"
                 >
-                  Live Demo
+                  Live Demo (Vercel)
                 </a>
                 <a
                   href={project.repoUrl}
